@@ -5,9 +5,9 @@ They are special filters for data. With tem you can create different streams of 
 Channels are created on the fly during subscription, which means they don't have to be initialized.
 
 ### Types
-* Public: anyone can subscribe.
-* Private: Your system grants access to the users to be able to subscribe.
-* Presence: Your system grants access and data to the users to be able to subscribe and share information on subscription, which will be sent to all other subscribers of the channel.
+* [Public](#public-channel): anyone can subscribe.
+* [Private](#private-channel): Your system grants access to the users to be able to subscribe.
+* [Presence](#presence-channel): Your system grants access and data to the users to be able to subscribe and share information on subscription, which will be sent to all other subscribers of the channel.
 
 ## Public channel
 
