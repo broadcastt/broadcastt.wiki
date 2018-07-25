@@ -1,6 +1,10 @@
 These guides are designed for library makers.
 
-# Authentication
+* [Authentication](#authentication)
+* [Rest API](#rest-api)
+* [WebSocket protocol](#websocket-protocol)
+
+## Authentication
 
 The following guide shows how the signing mechanism works which used by private and presence channels.
 
@@ -23,10 +27,10 @@ For presence channels the response must contain a JSON string with an auth prope
 
 > The response must be JSON-encoded before returning it to the client.
 
-# Rest API
+## Rest API
 
 _In progress_
 
-# WebSocket protocol
+## WebSocket protocol
 
 _In progress_
