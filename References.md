@@ -1,10 +1,12 @@
 These guides are designed for library makers.
 
-* [Authentication](#authentication)
+* [Authentication signature](#authentication-signature)
 * [Rest API](#rest-api)
+  * [Events](#events)
+  * [Authentication](#authentication)
 * [WebSocket protocol](#websocket-protocol)
 
-## Authentication
+## Authentication signature
 
 The following guide shows how the signing mechanism works which used by private and presence channels.
 
