@@ -1,4 +1,4 @@
-Applications can have infinity number of channels.
+Applications can have infinite number of channels.
 
 They are special filters for data. With tem you can create different streams of information.
 
