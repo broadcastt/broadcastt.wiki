@@ -1,4 +1,4 @@
-* [Home](./)
+* [About](./)
 * [Channels](Channels)
   * [Public](Channels#public-channel)
   * [Private](Channels#private-channel)
