@@ -1,6 +1,6 @@
 These guides are designed for library makers.
 
-* [Authentication signature](References:-Authentication-signature)
+* [Authentication signature](References%3A-Authentication-signature)
 * [Rest API](#rest-api)
   * [Events](#events)
   * [Authentication](#authentication)
