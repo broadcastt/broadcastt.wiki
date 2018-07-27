@@ -5,6 +5,6 @@
   * [Presence](Channels#presence-channel)
 * [References](References)  
   * [Authentication](References%3A-Authentication-signature)
-  * [Rest API](References#rest-api)
+  * [Rest API](References%3A-Rest-API)
   * [WebSocket protocol](References#websocket-protocol)
 * [Libraries](Libraries)
