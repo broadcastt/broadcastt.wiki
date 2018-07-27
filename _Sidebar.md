@@ -4,7 +4,7 @@
   * [Private](Channels#private-channel)
   * [Presence](Channels#presence-channel)
 * [References](References)  
-  * [Authentication](References:-Authentication-signature)
+  * [Authentication](References%3A-Authentication-signature)
   * [Rest API](References#rest-api)
   * [WebSocket protocol](References#websocket-protocol)
 * [Libraries](Libraries)
