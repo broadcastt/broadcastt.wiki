@@ -101,7 +101,7 @@ _In progress_
 
 _In progress_
 
-### `Channel Events`
+### Channel Events
 
 These type of messages are sent from a *channel* to *clients*.
 
