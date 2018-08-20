@@ -6,5 +6,5 @@
 * [References](References)  
   * [Authentication](References-‐-Authentication-signature)
   * [Rest API](References-‐-Rest-API)
-  * [WebSocket protocol](References-‐-WebSocket-protocol)
+  * [Channel protocol](References-‐-Channel-protocol)
 * [Libraries](Libraries)
