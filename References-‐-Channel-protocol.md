@@ -53,3 +53,44 @@ The error code indicates the following rules
 
 ## Events
 
+Events are WebSocket frames with a predefined structure. The frame has to be a JSON object which has to have an `event` property and can have a `data` property.
+
+For consistency the optional `data` property must be a string which means JSON objects must be serialized.
+
+### Connection Events
+
+#### `broadcastt::connection_established` From *channel* to *client*
+
+This event is triggered when a client successfully connected to the application. When this event has been triggered subscriptions can be made to channels using the WebSocket connection.
+
+```
+{
+  "event": "broadcastt:connection_established",
+  "data": String
+}
+```
+
+Here the `data` property is a is a JSON-encoded hash of following format:
+
+```
+{
+  "socket_id": String // A unique identifier for the connected client
+  "activity_timeout": Number // The number of seconds between ping attempts
+}
+```
+
+#### `Error Events` From *channel* to *client*
+
+_In progress_
+
+#### `Subscription Events` From *client* to *channel*
+
+_In progress_
+
+#### `Subscription Events` From *channel* to *client*
+
+_In progress_
+
+#### `Channel Events` From *channel* to *client*
+
+_In progress_
