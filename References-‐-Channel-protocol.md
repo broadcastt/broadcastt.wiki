@@ -79,18 +79,32 @@ Here the `data` property is a is a JSON-encoded hash of following format:
 }
 ```
 
-#### `Error Events` From *channel* to *client*
+### Error Events
+
+#### `broadcastt:error` From *channel* to *client*
 
 _In progress_
 
-#### `Subscription Events` From *client* to *channel*
+### Subscription Events
+
+#### `broadcastt:subscribe` From *client* to *channel*
 
 _In progress_
 
-#### `Subscription Events` From *channel* to *client*
+#### `broadcastt:unsubscribe` From *client* to *channel*
 
 _In progress_
 
-#### `Channel Events` From *channel* to *client*
+#### `broadcastt:subscription_succeeded` From *channel* to *client*
+
+`broadcastt_internal:subscription_succeeded`
+
+_In progress_
+
+### `Channel Events`
+
+These type of messages are sent from a *channel* to *clients*.
+
+Channel events are associated with a single channel.
 
 _In progress_
