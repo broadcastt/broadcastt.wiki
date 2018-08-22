@@ -6,7 +6,7 @@ To be able to sending and receiving messages you have to have an implementation 
 | ------------ | -------------- | ------------- |
 | Android/Java | Soon           |               |
 | iOS: Swift   | Soon           |               |
-| JavaScript   | In development | [GitHub](https://github.com/Nerg4l/broadcastt-js) |
+| JavaScript   | In development | [GitHub](https://github.com/broadcastt/broadcastt-js) |
 
 ### Official server libraries
 
@@ -14,6 +14,6 @@ To be able to sending and receiving messages you have to have an implementation 
 | ----------- | -------------- | ------------- |
 | Go          | Soon           |               |
 | Java        | Soon           |               |
-| PHP         | In development | [GitHub](https://github.com/Nerg4l/broadcastt-php-http) |
-| Laravel     | In development | [GitHub](https://github.com/Nerg4l/broadcastt-laravel-http) |
+| PHP         | In development | [GitHub](https://github.com/broadcastt/broadcastt-php-http) |
+| Laravel     | In development | [GitHub](https://github.com/broadcastt/broadcastt-laravel-http) |
 | Python      | Soon           |               |
